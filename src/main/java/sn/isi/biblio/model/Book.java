@@ -10,10 +10,13 @@ public class Book {
     private int totalCopies;
     private int availableCopies;
     private Category category;
-    private String author;
+    private Author author;
 
 
-    public Book(int id, String isbn, String title, int publicationYear, String publisher, int pageCount, int totalCopies, int availableCopies, Category category, String author) {
+    public Book() {
+    }
+
+    public Book(int id, String isbn, String title, int publicationYear, String publisher, int pageCount, int totalCopies, int availableCopies, Category category, Author author) {
         this.id = id;
         this.isbn = isbn;
         this.title = title;
@@ -98,11 +101,11 @@ public class Book {
         this.category = category;
     }
 
-    public String getAuthor() {
+    public Author getAuthor() {
         return author;
     }
 
-    public void setAuthor(String author) {
+    public void setAuthor(Author author) {
         this.author = author;
     }
 

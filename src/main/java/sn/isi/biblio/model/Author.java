@@ -6,6 +6,9 @@ public class Author {
     private String firstName;
     private String nationality;
 
+    public Author() {
+    }
+
     public Author(int id, String lastName, String firstName, String nationality) {
         this.id = id;
         this.lastName = lastName;
